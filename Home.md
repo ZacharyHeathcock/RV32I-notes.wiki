@@ -4,13 +4,13 @@
 ### What is Pipelining?
 
 ### How does RISC-V handle pipelining
-'''mermaid
+```mermaid
 flowchart LR
 IF --> ID
 ID --> EX
 EX --> MEM
-WB --> WB
-'''
+MEM --> WB
+```
 
 ## Hazards
 
