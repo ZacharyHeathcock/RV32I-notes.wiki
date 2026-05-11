@@ -1,13 +1,17 @@
 # RV32I Implementation
 
 ## Pipelining in RISC-V
-What is Pipelining?
+### What is Pipelining?
 
-Test
+### How does RISC-V handle pipelining
+'''mermaid
+flowchart LR
+IF --> ID
+ID --> EX
+EX --> MEM
+WB --> WB
+'''
 
-
-
-Test 2
 ## Hazards
 
 ## Simulation
