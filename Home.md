@@ -4,10 +4,12 @@
 "To command a computer’s hardware, you must speak its language.
 The words of a computer’s language are called instructions, and its
 vocabulary is called an instruction set" (David A Patterson and John L. Hennessy p.166). Two ISA's may have a way to command a jump or branch, but the ISA specifies to the hardware how that jump or branch is handled. 
+ 
 ### RISC-V
 RISCV is an open source ISA unique from x86 and ARM.
 As it is open source, it is often the choice for home enthusiast and individuals without the necessary licensure for producing x86 or ARM processors. This open source aspect also means that anyone with an idea can work to have a new instruction added to the instruction set. This alone makes RISC-V an interesting ISA to explore. 
 
+<img width="860" height="657" alt="image" src="https://github.com/ZacharyHeathcock/RV32I-notes/blob/main/Images/RISC-V%20Single%20Cycle%20Processor.png" />
 
 ## Pipelining in RISC-V
 ### What is Pipelining?
