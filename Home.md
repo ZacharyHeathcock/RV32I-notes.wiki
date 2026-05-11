@@ -1,6 +1,9 @@
 # RV32I Implementation
 
 ## Instruction Set Architecture (ISA)
+"To command a computer’s hardware, you must speak its language.
+The words of a computer’s language are called instructions, and its
+vocabulary is called an instruction set."
 ### RISC-V
 RISCV is an open source ISA unique from x86 and ARM.
 As it is open source, it is often the choice for home enthusiast and individuals without the necessary licensure for producing x86 or ARM processors. This open source aspect also means that anyone with an idea can work to have a new instruction added to the instruction set. This alone makes RISC-V an interesting ISA to explore. 
@@ -34,3 +37,6 @@ MEM --> WB
 ## Verification
 
 ## Testing on an FPGA
+
+### Refrences
+_Patterson, D. A., & Hennessy, J. L. (2021). Computer Organization and Design RISC-V edition: The hardware software interface. Morgan Kaufmann. _
