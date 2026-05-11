@@ -10,6 +10,15 @@ As it is open source, it is often the choice for home enthusiast and individuals
 ### What is Pipelining?
 
 ### How does RISC-V handle pipelining
+| Stage | Description |
+| ----- | ----------- |
+| Instruction Fetch (IF) | Desc1 |
+| Instruction Decode (ID) | Desc2 |
+| Execution (EX) | Desc3 |
+| Memory (MEM) | Desc4 |
+| Write Back (WB) | Desc5 |
+
+
 ```mermaid
 flowchart LR
 IF --> ID
