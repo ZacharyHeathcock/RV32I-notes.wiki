@@ -39,4 +39,4 @@ MEM --> WB
 ## Testing on an FPGA
 
 ### Refrences
-**Patterson, D. A., & Hennessy, J. L. (2021). Computer Organization and Design RISC-V edition: The hardware software interface. Morgan Kaufmann.**
+Patterson, D. A., & Hennessy, J. L. (2021). Computer Organization and Design RISC-V edition: The hardware software interface. Morgan Kaufmann.
