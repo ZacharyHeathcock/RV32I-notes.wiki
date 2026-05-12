@@ -44,7 +44,11 @@ MEM --> WB
 ```
 
 ## Hazards
+Hazards are problems introduced into the processor by piplining. These are issues that arise from multiple executions occuring at the same time and happen for a variety of reasons. Access to and updates to data can result in reading the new value instead of the old, writing two different values at the same time can raise a hazzard, and reading a value before the new one has been read are all hazards of the memory variety.
 
+Another are of hazards comes in from jump and branch commands. When the program counter executes the next instruction, this can result in wasted resources that need to be tossed or processes that need to be stalled. Because CPU's speculate, these false speculations can be called a miss. These hazards can be handled by stalling processes when a branch is to occur, or flushing the bad data before it is read by an instruction or written to memory. 
+
+The last common type of hazards occurs from competing for the same resources. When two operations want access to the ALU, only one can have it. This can be easily avoided with stalling, but can also be addressed by increasing the amount of resources when applicable. An example is an application requiring 8gb of ram, when the system only has 6gb to provide. Increasing the systems ram amount may address this structural hazard. 
 ## Simulation
 
 ## Verification
