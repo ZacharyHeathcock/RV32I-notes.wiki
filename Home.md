@@ -14,8 +14,16 @@ Figure 1 An abstract view of the implementation
 of the RISC-V subset showing the major functional
 units and the major connections between them (Figure 4.12 David A Patterson and John L. Hennessy p.478)
 
+## Control in RISC-V
+The control unit handles the control of various MUX's along the process of the processor. The Control unit takes an input of 7 bits [6-0] from the instruction and maps it into 6 single bit control streams, and one 2 bit, the ALUop. These control bits select behavior of the system by changing where data is pathing by way of 2 input multiplexors. 
+
+The ALUop control bits get sent to the specific control for the ALU. The alu control unit also takes in 4 bits of input [30, 14-12] from the instruction. This allows the ALU to do the correct operations with the data it is fed from the registers. 
+
 ## Pipelining in RISC-V
 ### What is Pipelining?
+Pipelining breaks down the single cycle processor into more simple modules. By doing so, the processor is able to operate on different instructions at every stage of the pipeline, increasing instruction throughput. A fairly standard pipeline, and the one we will use here, is Instruction fetch, Instruction Decode, Execution, Memory, Write Back. Where IF takes an input of instruction from the registers, ID takes the current instruction and breaks it down into control logic system behaviors. Also setting which registers are being used, and what operation be executed on those. The execution uses the ALU and control unit to take in the registers and/or imm as input and output the corresponding values. Memory takes the output values of the execution phase, including operation results, register addresses, and other pertinent information and stores it into the memory, or alternatively it reads the values requested by the instruction and places that into the necessary registers. Lastly, Write back takes the correct instruction and sends it back to the PC for execution of the next operation. In a branch (or jump) this value will not simply be PC + 4.
+
+In order to gain any value from breaking down this execution into modules, we must be able to store the states in registers. This is necessary because each stage may take more cycles than a previous. If the data was sent immediately to the next stage, then the expected value and the read value may not align, causing major issues within the function of the processor. 
 
 ### How does RISC-V handle pipelining
 | Stage | Description |
